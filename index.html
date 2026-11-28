@@ -968,18 +968,16 @@
       border-bottom: 0;
       background:
         radial-gradient(60% 300px at 50% 100%, rgba(255, 182, 18, .2), transparent 70%),
-        radial-gradient(2px 2px at 12% 9%, rgba(255, 255, 255, .7) 50%, transparent 51%),
-        radial-gradient(1.5px 1.5px at 31% 5%, rgba(255, 255, 255, .5) 50%, transparent 51%),
-        radial-gradient(2px 2px at 48% 13%, rgba(255, 255, 255, .55) 50%, transparent 51%),
-        radial-gradient(1.5px 1.5px at 58% 4%, rgba(255, 255, 255, .6) 50%, transparent 51%),
-        radial-gradient(1.5px 1.5px at 22% 21%, rgba(255, 255, 255, .35) 50%, transparent 51%),
-        radial-gradient(1.5px 1.5px at 91% 7%, rgba(255, 255, 255, .5) 50%, transparent 51%),
-        linear-gradient(180deg, #07080b 0%, #0d1118 55%, #171a20 100%);
+        linear-gradient(180deg, rgba(11, 13, 18, 0) 0%, rgba(11, 13, 18, 0) 48%, rgba(11, 13, 18, .9) 80%, #0b0d12 100%),
+        linear-gradient(105deg, rgba(8, 10, 12, .3) 0%, rgba(8, 10, 12, .12) 48%, rgba(8, 10, 12, 0) 100%),
+        url("assets/hero-steel-plate.jpg") center top / cover no-repeat,
+        #1b1e24;
     }
     .hero::before { content: none; }
     .hero-grid { min-height: 0; }
     .hero-copy { padding-block: 72px 40px; }
     .hero h1 { font-size: clamp(64px, 6vw, 92px); }
+    .hero-note { color: var(--steel-light); }
     .skyline { position: relative; z-index: 1; display: block; overflow: hidden; margin-top: -8px; line-height: 0; }
     .skyline img { display: block; width: 100%; min-width: 1040px; height: auto; margin-inline: auto; }
     @media (max-width: 1040px) {
