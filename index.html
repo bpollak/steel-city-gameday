@@ -44,7 +44,7 @@
         "name": "Steel City Gameday",
         "url": "https://steelcitygameday.com/",
         "description": "Make picks on every Steelers game with your friends. The app scores the picks, crowns a winner for each game and keeps season standings. Group chat included. For iPhone.",
-        "softwareVersion": "1.0.8",
+        "softwareVersion": "1.0.9",
         "operatingSystem": "iOS",
         "downloadUrl": "https://apps.apple.com/us/app/steel-city-gameday/id6806732803",
         "applicationCategory": "SportsApplication",
@@ -1080,7 +1080,7 @@
           </a>
           </div>
           <p class="hero-note">Chat is always free · Public and private Crews · No wagering</p>
-          <a class="hero-release" href="#latest">Latest update: version 1.0.8 <span aria-hidden="true">&nbsp;↓</span></a>
+          <a class="hero-release" href="#latest">New in 1.0.9: picks about the Steelers, and your standing in the chat <span aria-hidden="true">&nbsp;↓</span></a>
         </div>
 
         <figure class="hero-art" aria-label="Example Crew chat during a Steelers game, with the score and a Flash Pick">
@@ -1102,8 +1102,8 @@
               </div>
               <div class="room-tabs">
                 <span class="room-tab">Picks</span>
-                <span class="room-tab on">Room</span>
-                <span class="room-tab">Receipts</span>
+                <span class="room-tab on">Chat</span>
+                <span class="room-tab">Results</span>
               </div>
             </div>
             <div class="room-body">
@@ -1139,7 +1139,7 @@
             <div class="room-tabbar">
               <span><svg viewBox="0 0 24 24"><path d="M16 11c1.66 0 3-1.34 3-3s-1.34-3-3-3-3 1.34-3 3 1.34 3 3 3zm-8 0c1.66 0 3-1.34 3-3S9.66 5 8 5 5 6.34 5 8s1.34 3 3 3zm0 2c-2.33 0-7 1.17-7 3.5V19h14v-2.5c0-2.33-4.67-3.5-7-3.5zm8 0c-.29 0-.62.02-.97.05 1.16.84 1.97 1.97 1.97 3.45V19h6v-2.5c0-2.33-4.67-3.5-7-3.5z"/></svg>Crews</span>
               <span class="on"><svg viewBox="0 0 24 24"><path d="M20.5 3.5c-3.6-1.2-8.3.2-11.7 3.6S3.2 15.5 3.5 20.5c3.6 1.2 8.3-.2 11.7-3.6s4.5-8.1 5.3-13.4zM8.4 15.6l-1.1-1.1 8.2-8.2 1.1 1.1-8.2 8.2z"/></svg>Game Day</span>
-              <span><svg viewBox="0 0 24 24"><path d="M19 4h-1V2h-2v2H8V2H6v2H5a2 2 0 00-2 2v14a2 2 0 002 2h14a2 2 0 002-2V6a2 2 0 00-2-2zm0 16H5V9h14v11zM7 11h3v3H7zm4 0h3v3h-3zm4 0h3v3h-3zM7 15h3v3H7zm4 0h3v3h-3z"/></svg>Season</span>
+              <span><svg viewBox="0 0 24 24"><path d="M19 4h-1V2h-2v2H8V2H6v2H5a2 2 0 00-2 2v14a2 2 0 002 2h14a2 2 0 002-2V6a2 2 0 00-2-2zm0 16H5V9h14v11zM7 11h3v3H7zm4 0h3v3h-3zm4 0h3v3h-3zM7 15h3v3H7zm4 0h3v3h-3z"/></svg>Standings</span>
               <span><svg viewBox="0 0 24 24"><path d="M12 10a2 2 0 100 4 2 2 0 000-4zm-5.7 5.7l1.4-1.4A4 4 0 018 12c0-1.2.4-2.2 1.1-3l-1.4-1.4A6 6 0 006 12c0 1.7.7 3.2 1.7 4.3zm11.4 0A6 6 0 0018 12c0-1.7-.7-3.2-1.7-4.3l-1.4 1.4c.7.8 1.1 1.8 1.1 3s-.4 2.2-1.1 3l1.4 1.4zM4.9 18.5l1.4-1.4A8 8 0 014 12c0-2.2.9-4.2 2.3-5.7L4.9 4.9A10 10 0 002 12c0 2.8 1.1 5.3 2.9 7.1zm14.2 0A10 10 0 0022 12c0-2.8-1.1-5.3-2.9-7.1l-1.4 1.4A8 8 0 0120 12c0 2.2-.9 4.2-2.3 5.7l1.4 1.4z"/></svg>The Wire</span>
               <span><svg viewBox="0 0 24 24"><path d="M19.4 13a7.6 7.6 0 000-2l2.1-1.6-2-3.5-2.5 1a7.7 7.7 0 00-1.7-1L15 3.3H9L8.7 5.9a7.7 7.7 0 00-1.7 1l-2.5-1-2 3.5L4.6 11a7.6 7.6 0 000 2l-2.1 1.6 2 3.5 2.5-1c.5.4 1.1.7 1.7 1l.3 2.6h6l.3-2.6c.6-.3 1.2-.6 1.7-1l2.5 1 2-3.5L19.4 13zM12 15.5a3.5 3.5 0 110-7 3.5 3.5 0 010 7z"/></svg>Settings</span>
             </div>
@@ -1171,22 +1171,26 @@
 
     <section class="feature-section light release-section" id="latest" aria-labelledby="release-title">
       <div class="wrap">
-        <p class="feature-kicker">Latest update · Version 1.0.8</p>
-        <h2 class="display" id="release-title">What changed in version 1.0.8</h2>
-        <p class="feature-lede">Join Steel City Public Crew to chat and make picks with other Steelers fans, alongside your private Crews. Update to 1.0.8 on the App Store. <a href="updates/#v1-0-8">See what’s new</a>.</p>
+        <p class="feature-kicker">Latest update</p>
+        <h2 class="display" id="release-title">What changed in version 1.0.9</h2>
+        <p class="feature-lede">Pregame picks are now about the Steelers, and the chat now shows your standing. Update on the App Store. <a href="updates/#v1-0-9">See what’s new</a>.</p>
         <a class="button button-primary" href="https://apps.apple.com/us/app/steel-city-gameday/id6806732803" target="_blank" rel="noopener noreferrer">Update on the App Store <span aria-hidden="true">↗</span></a>
         <div class="feature-points">
           <article class="feature-point">
-            <h3>Public and private Crews</h3>
-            <p>The public Crew includes pregame picks, live Flash Picks, chat, the game tally and the season tally. Your invite-only Crews stay private.</p>
+            <h3>Picks about the Steelers</h3>
+            <p>Pregame questions now use the Steelers’ own numbers and that week’s opponent. One example from the Texans game: will the Steelers get at least 3 sacks?</p>
           </article>
           <article class="feature-point">
-            <h3>Your weekly matchup</h3>
-            <p>Game Day shows who the Steelers are playing each week, so the opponent is right there with your picks.</p>
+            <h3>Your standing in the chat</h3>
+            <p>The game chat now shows your Crew, the score and your place. Tap your place to see this game’s points, the season standings and your picks.</p>
           </article>
           <article class="feature-point">
-            <h3>Different calls each week</h3>
-            <p>Pregame question sets rotate starting with Week 6. Live Flash Picks vary by game and scoreboard situation. All picks are for points only.</p>
+            <h3>A Standings tab</h3>
+            <p>The Season tab is now called Standings, and it shows your own place.</p>
+          </article>
+          <article class="feature-point">
+            <h3>Picks, Chat and Results</h3>
+            <p>Game Day now has three views: Picks, Chat and Results. During a live game the app opens to the chat.</p>
           </article>
         </div>
       </div>
@@ -1278,14 +1282,14 @@
         <div class="feature-copy">
           <p class="feature-kicker">5 · All season</p>
           <h2 class="display" id="season-tally-title">Season tally</h2>
-          <p class="feature-lede">Points from every game add up across the regular season. The season standings show where everyone in your Crew ranks, and the leader wears the crown.</p>
+          <p class="feature-lede">Points from every game add up across the regular season. The Standings tab shows where everyone in your Crew ranks, and the leader wears the crown.</p>
           <div class="feature-points">
             <article class="feature-point">
               <h3>Checkpoints</h3>
               <p>The standings have checkpoints at Week 4, Week 9, Week 14 and Week 18. Playoffs are not included.</p>
             </article>
             <article class="feature-point">
-              <h3>Also on that screen</h3>
+              <h3>Also on the Standings tab</h3>
               <p>The Steelers record and every final score.</p>
             </article>
           </div>
