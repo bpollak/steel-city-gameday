@@ -792,6 +792,7 @@
     .feature-stage-dual .stage-phone:last-child { z-index: 2; margin-left: -54px; transform: rotate(4deg) translateY(18px); }
 
     /* Latest release */
+    .sticker-preview { display: block; width: 100%; max-width: 510px; height: auto; margin-inline: auto; border-radius: 18px; background: #171719; }
     .release-section { padding-block: clamp(56px, 6vw, 80px); }
     .release-heading { display: flex; align-items: flex-end; justify-content: space-between; flex-wrap: wrap; gap: 24px; }
     .release-section .feature-kicker { color: #875800; }
@@ -1080,7 +1081,7 @@
           </a>
           </div>
           <p class="hero-note">Chat is always free · Public and private Crews · No wagering</p>
-          <a class="hero-release" href="#latest">New in 1.0.11: new stickers that move when they land <span aria-hidden="true">&nbsp;↓</span></a>
+          <a class="hero-release" href="#latest">Preview the new Pittsburgh stickers <span aria-hidden="true">&nbsp;↓</span></a>
         </div>
 
         <figure class="hero-art" aria-label="Example Crew chat during a Steelers game, with the score and a Flash Pick">
@@ -1170,29 +1171,19 @@
     </section>
 
     <section class="feature-section light release-section" id="latest" aria-labelledby="release-title">
-      <div class="wrap">
-        <p class="feature-kicker">Latest update</p>
-        <h2 class="display" id="release-title">What changed in version 1.0.11</h2>
-        <p class="feature-lede">Stickers are new, and the big ones move when they land. Update on the App Store. <a href="updates/#v1-0-11">See what’s new</a>.</p>
-        <a class="button button-primary" href="https://apps.apple.com/us/app/steel-city-gameday/id6806732803" target="_blank" rel="noopener noreferrer">Update on the App Store <span aria-hidden="true">↗</span></a>
-        <div class="feature-points">
-          <article class="feature-point">
-            <h3>Stickers that look like stickers</h3>
-            <p>Each sticker is now a steel badge, and many have their own drawing.</p>
-          </article>
-          <article class="feature-point">
-            <h3>Big moments move</h3>
-            <p>Touchdown throws confetti, Sack shakes and the Terrible Towel waves when they land in the chat.</p>
-          </article>
-          <article class="feature-point">
-            <h3>A shorter tray</h3>
-            <p>The tray now has 32 stickers across Steelers, Game, Mood, Picks and Players.</p>
-          </article>
-          <article class="feature-point">
-            <h3>The current roster</h3>
-            <p>The Players stickers match the current Steelers roster.</p>
-          </article>
+      <div class="wrap feature-grid media-right">
+        <div>
+          <p class="feature-kicker">Version 1.0.12 · Submitted for App Review</p>
+          <h2 class="display" id="release-title">Yinz see that?</h2>
+          <p class="feature-lede">A pierogi with binoculars. A parking chair that says “Nobody move.” A kick from Boz that never looked in doubt. They’re three of the 42 animated stickers coming to Crew chat.</p>
+          <p class="feature-lede"><a href="updates/#v1-0-12">What’s coming in 1.0.12</a></p>
         </div>
+        <video class="sticker-preview" controls playsinline preload="none" width="540" height="570"
+          poster="assets/crew-stickers-1-0-12.jpg"
+          aria-label="Animated sticker preview featuring the Pittsburgh parking chair, a pierogi, Chris Boswell and Pat Freiermuth">
+          <source src="assets/crew-stickers-1-0-12.mp4" type="video/mp4">
+          <a href="assets/crew-stickers-1-0-12.mp4">Watch the four-sticker preview</a>
+        </video>
       </div>
     </section>
 
